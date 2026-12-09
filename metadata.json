@@ -1,0 +1,6 @@
+{
+  "name": "FlipKart Commerce",
+  "description": "A Flipkart-inspired online shopping platform with product catalog, persistent cart, COD checkout, order tracking, and role-protected admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
